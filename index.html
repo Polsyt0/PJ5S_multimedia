@@ -1,0 +1,84 @@
+    <!doctype html>
+    <html lang="es">
+    <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>SetupTech Showcase — Mi setup tecnológico</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/p5@1.6.0/lib/p5.min.js"></script>
+    </head>
+    <body>
+
+    <div id="p5-wrapper"></div>
+
+    <header class="site-header">
+        <h1>SetupTech Showcase</h1>
+        <p class="subtitle">Presentación interactiva de setups y tecnología</p>
+    </header>
+
+    <nav class="site-nav">
+        <ul>
+        <li><a href="#features">Características</a></li>
+        <li><a href="#gallery">Galería</a></li>
+        <li><a href="#contact">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <main class="content">
+        <section id="hero" class="card">
+        <h2>Bienvenido a mi setup</h2>
+        <p>Explora ideas, periféricos y consejos para montar un escritorio orientado a productividad y creación de contenido.</p>
+        <a class="cta" href="#gallery">Ver galería</a>
+        </section>
+
+        <section id="features" class="card">
+        <h3>Características</h3>
+        <ul>
+            <li>Periféricos recomendados (teclados, ratones, monitores ultrapanorámicos).</li>
+            <li>Consejos de ergonomía y cable management.</li>
+            <li>Herramientas de software para streaming y productividad.</li>
+        </ul>
+        </section>
+
+        <section id="gallery" class="card">
+        <h3>Galería</h3>
+        <div class="gallery-grid">
+            <figure>
+            <img src="IMG_0563.jpg" alt="Setup 1 — escritorio minimalista">
+            <figcaption>Minimal + productividad</figcaption>
+            </figure>
+            <figure>
+            <img src="IMG-20230320-WA0016.jpeg" alt="Setup 2 — creativo">
+            <figcaption>Para creadores de contenido</figcaption>
+            </figure>
+            <figure>
+            <img src="PXL_20221025_165942124.NIGHT.jpg" alt="Setup 3 — ergonómico">
+            <figcaption>Ergonomía y confort</figcaption>
+            </figure>
+        </div>
+        </section>
+
+        <section id="contact" class="card">
+        <h3>Contacto</h3>
+        <form id="contact-form" action="#" method="post" novalidate>
+            <label for="name">Nombre</label>
+            <input id="name" name="name" type="text" required>
+
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required>
+
+            <label for="message">Mensaje</label>
+            <textarea id="message" name="message" rows="4" required></textarea>
+
+            <button type="submit" class="btn">Enviar</button>
+        </form>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2025 SetupTech Showcase — No es sobre pueblos de Murcia.</p>
+    </footer>
+
+    <script src="sketch.js"></script>
+    </body>
+    </html>
